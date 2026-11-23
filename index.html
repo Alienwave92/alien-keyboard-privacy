@@ -18,7 +18,8 @@
     body { color: #e3e5e7; background: #16181a; }
     code { background: #23272a !important; }
     hr { border-color: #2c3134 !important; }
-    .box { background: #1d2124 !important; border-color: #2c3134 !important; }
+    h3 { font-size: 1.02rem; margin: 1.6rem 0 .4rem; }
+  .box { background: #1d2124 !important; border-color: #2c3134 !important; }
   }
   h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .35rem; }
   h2 { font-size: 1.2rem; margin: 2.4rem 0 .6rem; }
@@ -34,7 +35,7 @@
 <body>
 
 <h1>Alien Keyboard — Privacy Policy</h1>
-<p class="sub">Last updated: 11 September 2026</p>
+<p class="sub">Last updated: 23 November 2026</p>
 
 <p>
 Alien Keyboard is a translating keyboard published by AlienWave Tech Solutions. Because a keyboard
@@ -43,10 +44,8 @@ leaves your phone, and what does not.
 </p>
 
 <p>
-<strong>The two versions work differently, so this policy is in two parts.</strong> The iPhone and
-iPad version translates entirely on your device and sends nothing anywhere. The Android version
-sends the sentence you dictate to Google's translation service. Read the part that matches the
-phone you are using.
+<strong>The two versions work differently, so this policy is in two parts.</strong> Read the part
+that matches the phone you are using.
 </p>
 
 <hr>
@@ -54,47 +53,63 @@ phone you are using.
 <h2>iPhone and iPad</h2>
 
 <div class="box">
-<strong>The short version.</strong> Nothing you type leaves your device. Translation runs on the
-device itself, using Apple's built-in translation. There is no server involved — not ours, not
-Google's, not anyone's. We have no account system, no ads and no analytics, and we never receive
-or store anything you type.
+<strong>The short version.</strong> We run no server, have no account system, no ads and no
+analytics, and never receive anything you type or say. Some pairs are translated on the device;
+for the rest — Urdu among them — the text to be translated goes straight from your iPhone to
+Google Translate, and only after you turn translation on. Speech is turned into text by Apple or,
+for Urdu, by an optional model that runs on the iPhone. Audio is never saved or sent to us.
 </div>
 
-<p>
-<strong>Translation.</strong> When you press Translate, the text you typed is translated by iOS on
-the device. Each language pair is downloaded once from Apple and then works with no internet
-connection at all. The text is never transmitted.
-</p>
-
-<p>
-<strong>Speaking.</strong> The keyboard itself has no microphone access — iOS does not permit
-custom keyboards to record audio. If you use the microphone inside the Alien Keyboard app to speak
-instead of typing, what you say is turned into text by Apple's own speech recognition, which may
-process it on Apple's servers, exactly as dictation on the system keyboard does. That is between
-you and Apple, under Apple's privacy policy. We never see it, and no audio is captured, stored or
-transmitted by us.
-</p>
-
-<p>
-<strong>Clipboard history.</strong> Up to ten recent copies are kept so the clipboard panel can
-offer them for pasting. They are encrypted on your device with a key held in the iPhone's
-keychain, they are never transmitted, and they are not included in backups. You can clear them at
-any time in the app, under Keyboard settings.
-</p>
-
-<p>
-<strong>Learned words.</strong> Words you type that are not in the built-in dictionary are
-remembered on your device so suggestions improve. They never leave it.
-</p>
-
-<p>
-<strong>Your settings.</strong> Chosen languages, theme, key size, sound and vibration preferences
-are stored on your device only.
-</p>
-
-<p>
-Deleting the app removes all of it.
-</p>
+<p><em>Alien Keyboard for iPhone and iPad (version 2.8 and later).</em></p>
+<h3>Translation</h3>
+<ul>
+  <li>If Apple&#x27;s translation model for a language pair is downloaded on your iPhone (iOS 26 and later), that pair is translated on the device and the text does not leave it.</li>
+  <li>Every other pair (Urdu among them, and every pair on iOS 18 to 25) is sent over an encrypted connection directly from your iPhone to Google Translate, and only after you tap &quot;Turn on translation&quot;. The language of a text is recognised on the device.</li>
+  <li>What is sent: what you say into the microphone once it has been turned into text (part of a sentence may be sent at a pause while you are still speaking, so the translation is ready sooner); a clipboard item you hold to translate; text you paste into the live-translation panel; and, while &quot;Translate what I dictate&quot; is on (it is on by default), text that appears in the field without being typed on Alien Keyboard, such as Apple dictation or text pasted with the system Paste menu, when the two languages on the language pill differ.</li>
+  <li>Google&#x27;s privacy policy applies to what Google receives. Switch translation off under Privacy &amp; data &gt; Review what is sent, and &quot;Translate what I dictate&quot; off in Keyboard settings.</li>
+</ul>
+<h3>Reading aloud</h3>
+<ul>
+  <li>Lines are read by your iPhone&#x27;s own voices. For a language the iPhone has no voice for (such as Urdu), and only with translation on, the line is sent to Google&#x27;s text-to-speech service and the audio is played back.</li>
+</ul>
+<h3>Speech</h3>
+<ul>
+  <li>Apple&#x27;s Speech framework turns what you say into text. For some languages Apple may process the audio on its servers; Apple&#x27;s privacy policy applies.</li>
+  <li>The optional speech model (OpenAI Whisper, run by the WhisperKit library) recognises Urdu, and Punjabi, Pashto, Persian, Bengali, Nepali, Tamil, Indonesian and Malay where your iPhone cannot, entirely on the iPhone. While the model is getting ready, Urdu may be recognised by Apple&#x27;s Hindi recogniser instead; on the app&#x27;s Speak and Conversation screens Apple&#x27;s recogniser also listens alongside the model so words appear as you speak.</li>
+  <li>Audio is held in memory only for the turn being recognised. Alien Keyboard never saves audio and never sends it to Google or to us.</li>
+</ul>
+<h3>Voice typing from the keyboard</h3>
+<ul>
+  <li>iOS gives keyboards no microphone. The first time you tap the keyboard&#x27;s microphone, the app opens and starts a voice-typing session that keeps the microphone open in the background, so later taps work without leaving the keyboard. iOS shows the orange microphone indicator the whole time.</li>
+  <li>Audio between taps is discarded without being read. One turn lasts 2 minutes at most.</li>
+  <li>The session ends after 10 minutes without use, on a phone call, when you close the app, or when you tap &quot;Turn voice typing off&quot;.</li>
+</ul>
+<h3>Speech model download</h3>
+<ul>
+  <li>About 650 MB, downloaded from Hugging Face (huggingface.co) only when you ask for it. Hugging Face receives the usual information of any download, such as your IP address, and nothing you type or say. The model stays in the app&#x27;s storage, is excluded from backups, and can be deleted in the app.</li>
+</ul>
+<h3>Update check</h3>
+<ul>
+  <li>At most twice a day the app reads a public file on GitHub Pages to see whether a newer version exists. Nothing about you is sent with it.</li>
+</ul>
+<h3>Keyboard and app</h3>
+<ul>
+  <li>Text passed between the keyboard and the app is kept encrypted in their shared storage, and only briefly: it expires after about a minute.</li>
+  <li>A small diagnostic log (events, counts and timings, never what you type or say; at most 64 KB) stays on the device and is never sent.</li>
+  <li>Allow Full Access is used to reach the translation service, to read what you copy for Paste and the clipboard panel, to share settings with the app, and to open the app for voice typing.</li>
+</ul>
+<h3>Clipboard, learned words and shortcuts</h3>
+<ul>
+  <li>Up to 25 recent copies are kept on your iPhone, encrypted with a key that never leaves the device (so a backup cannot be read), and are never sent anywhere unless you choose to translate one. Pinned copies are kept when you clear the rest with Clear clipboard.</li>
+  <li>Your shortcuts and the words the keyboard learns are stored encrypted on the iPhone. (Words learned by a version before 2.8 are re-saved encrypted the next time an English word is learned.)</li>
+  <li>In password, code, email and web-address fields nothing is suggested, corrected, learned or remembered.</li>
+</ul>
+<h3>Feedback</h3>
+<ul>
+  <li>If you choose to send feedback, your mail app opens with your phone model, iOS version, voice languages and setup state written in. Nothing is sent until you press Send.</li>
+</ul>
+<p>Third parties: Google (translation and read-aloud; <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>), Apple (speech recognition and translation models; <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>), Hugging Face (model download; <a href="https://huggingface.co/privacy">huggingface.co/privacy</a>).</p>
+<p>We have no server, no account, no tracking, no ads and no analytics, and we keep no data about you. Deleting the app deletes everything it stored. Contact: <a href="mailto:Support@alienwavegroup.com">Support@alienwavegroup.com</a>.</p>
 
 <hr>
 
